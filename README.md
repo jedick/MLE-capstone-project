@@ -48,10 +48,10 @@ Our fine-tuned DeBERTa model achieves a **7 percentage point increase in average
 
 ### **Production-Ready Deliverables**
 
-- **🏋 [PyVers Python Package](https://github.com/jedick/pyvers)**: Comprehensive framework for model training with multi-dataset ingestion, 🤗 Hugging Face integration, and ⚡ PyTorch Lightning for scalable training
+- **🏋 [PyVers Python Package](pyvers)**: Comprehensive framework for model training with multi-dataset ingestion, 🤗 Hugging Face integration, and ⚡ PyTorch Lightning for scalable training
 - **🔀 [Fine-tuned Model](https://huggingface.co/jedick/DeBERTa-v3-base-mnli-fever-anli-scifact-citint)**: Publicly available model ready for inference
 - **🌐 [AI4Citations Web Application](https://huggingface.co/spaces/jedick/AI4citations)**: **Live application** on Hugging Face Spaces where users can input claims and evidence to get verification results and provide feedback for model improvement
-- **</> [Application Repository](https://github.com/jedick/AI4citations)**: Complete source code for [Gradio](https://github.com/gradio-app/gradio) frontend and evidence retrieval modules
+- **</> [Application Repository](https://github.com/jedick/AI4citations)**: Source code for [Gradio](https://github.com/gradio-app/gradio)-based frontend and evidence retrieval modules
 
 ### **Technical Innovation**
 - Improvement on state-of-the-art baselines that use the MultiVerS model based on Longformer
@@ -78,7 +78,7 @@ This project follows a systematic approach covering all aspects of the machine l
 | 🪜 | **Scaling Prototype** | [Scaling implementation](notebooks/08_Scaling-Up.ipynb) for production readiness |
 | 📐 | **Deployment Planning** | [Engineering plan](notebooks/09_Deployment-and-Engineering-Plan.md) and [architecture design](notebooks/10_Deployment-Architecture.md) |
 | 💫 | **Production Deployment** | [Blog post](https://jedick.github.io/blog/deploying-AI4citations-from-research-to-production/) documenting deployment process |
-| ❇ | **Project Sharing** | Public repositories (this one, [pyvers](https://github.com/jedick/pyvers), [AI4citations](https://github.com/jedick/AI4citations)) and [live application](https://huggingface.co/spaces/jedick/AI4citations) |
+| ❇ | **Project Sharing** | Public repositories (this one, [AI4citations](https://github.com/jedick/AI4citations)) and [live application](https://huggingface.co/spaces/jedick/AI4citations) |
 
 ## Data Sources
 
@@ -88,7 +88,7 @@ The project combines two high-quality datasets for biomedical citations with con
 - **Scope**: 1,409 scientific claims verified against 5,183 abstracts
 - **Source**: [GitHub Repository](https://github.com/allenai/scifact) | [Research Paper](https://doi.org/10.18653/v1/2020.emnlp-main.609)
 - **Main Topics**: gene expression, cancer, treatment, infection
-- **Data Quality**: Enhanced test fold with labels and abstract IDs from [`scifact_10`](https://github.com/dwadden/multivers/blob/main/script/get_data_train.sh)
+- **Data Quality**: Enhanced test fold with labels and abstract IDs from [scifact_10](https://github.com/dwadden/multivers/blob/main/script/get_data_train.sh)
 
 ### Citation-Integrity Dataset
 - **Scope**: 3,063 citation instances from biomedical publications
